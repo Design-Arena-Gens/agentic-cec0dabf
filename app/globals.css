@@ -1,0 +1,39 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light dark;
+}
+
+html {
+  direction: rtl; /* Arabic RTL */
+}
+
+body {
+  @apply bg-white text-gray-900 dark:bg-gray-950 dark:text-gray-100;
+}
+
+.container-ramy {
+  @apply max-w-7xl mx-auto px-4 sm:px-6 lg:px-8;
+}
+
+.card {
+  @apply rounded-2xl bg-white dark:bg-gray-900 shadow-soft border border-gray-200/60 dark:border-gray-800/60;
+}
+
+.btn {
+  @apply inline-flex items-center justify-center gap-2 rounded-xl px-4 py-2 text-sm font-medium transition-colors;
+}
+.btn-primary {
+  @apply btn bg-primary text-white hover:bg-emerald-600;
+}
+.btn-ghost {
+  @apply btn bg-transparent hover:bg-gray-100 dark:hover:bg-gray-800;
+}
+.progress {
+  @apply h-2 w-full rounded-full bg-gray-200 dark:bg-gray-800 overflow-hidden;
+}
+.progress > span {
+  @apply h-full block rounded-full bg-primary;
+}
